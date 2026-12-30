@@ -1,0 +1,1404 @@
+{
+  "select_grid_search": {
+    "mem920_v1matched": {
+      "knn": [
+        {
+          "k": 5,
+          "select_f1": 0.237771
+        },
+        {
+          "k": 11,
+          "select_f1": 0.224723
+        },
+        {
+          "k": 21,
+          "select_f1": 0.258309
+        },
+        {
+          "k": 31,
+          "select_f1": 0.300818
+        },
+        {
+          "k": 51,
+          "select_f1": 0.204521
+        },
+        {
+          "k": 75,
+          "select_f1": 0.234824
+        }
+      ],
+      "kernel": [
+        {
+          "bandwidth": 0.25,
+          "select_f1": 0.232215
+        },
+        {
+          "bandwidth": 0.5,
+          "select_f1": 0.187686
+        },
+        {
+          "bandwidth": 1.0,
+          "select_f1": 0.261676
+        },
+        {
+          "bandwidth": 1.5,
+          "select_f1": 0.249555
+        },
+        {
+          "bandwidth": 2.0,
+          "select_f1": 0.289959
+        },
+        {
+          "bandwidth": 3.0,
+          "select_f1": 0.30006
+        }
+      ]
+    },
+    "mem2584_v2matched": {
+      "knn": [
+        {
+          "k": 5,
+          "select_f1": 0.181794
+        },
+        {
+          "k": 11,
+          "select_f1": 0.167484
+        },
+        {
+          "k": 21,
+          "select_f1": 0.2057
+        },
+        {
+          "k": 31,
+          "select_f1": 0.257552
+        },
+        {
+          "k": 51,
+          "select_f1": 0.311424
+        },
+        {
+          "k": 75,
+          "select_f1": 0.328175
+        }
+      ],
+      "kernel": [
+        {
+          "bandwidth": 0.25,
+          "select_f1": 0.162855
+        },
+        {
+          "bandwidth": 0.5,
+          "select_f1": 0.215464
+        },
+        {
+          "bandwidth": 1.0,
+          "select_f1": 0.271777
+        },
+        {
+          "bandwidth": 1.5,
+          "select_f1": 0.298797
+        },
+        {
+          "bandwidth": 2.0,
+          "select_f1": 0.32708
+        },
+        {
+          "bandwidth": 3.0,
+          "select_f1": 0.331626
+        }
+      ]
+    }
+  },
+  "mp_confirmation": {
+    "mem920_v1matched": {
+      "knn_prob_then_util": {
+        "metrics": {
+          "f1": 0.2614373897707231,
+          "precision": 0.22148148148148147,
+          "recall": 0.3907407407407407,
+          "ndcg": 0.3400471734725578,
+          "slot_hit": 0.2159259259259259,
+          "hard_rate": 0.32555555555555554,
+          "rejection": 0
+        },
+        "risk_coverage": {
+          "overall_f1": 0.26143738977072306,
+          "coverage": 1.0,
+          "false_rejection_rate": 0.0,
+          "empty_pool_rejection": 0.0,
+          "accepted_only_f1": 0.26143738977072306
+        },
+        "paired_diffs": {
+          "minus_complete_v1_f1": {
+            "difference": 0.009907,
+            "lo": -0.027987,
+            "hi": 0.046981,
+            "n_pools": 60
+          },
+          "minus_quantile_gated_v2_f1": {
+            "difference": 0.115278,
+            "lo": 0.066845,
+            "hi": 0.166682,
+            "n_pools": 60
+          },
+          "minus_base_hard_cutoff_f1": {
+            "difference": 0.075511,
+            "lo": -0.009266,
+            "hi": 0.154614,
+            "n_pools": 60
+          }
+        }
+      },
+      "knn_prob_times_util": {
+        "metrics": {
+          "f1": 0.2517151675485009,
+          "precision": 0.21314814814814814,
+          "recall": 0.3768518518518518,
+          "ndcg": 0.3307337225689466,
+          "slot_hit": 0.20851851851851852,
+          "hard_rate": 0.3188888888888889,
+          "rejection": 0
+        },
+        "risk_coverage": {
+          "overall_f1": 0.2517151675485009,
+          "coverage": 1.0,
+          "false_rejection_rate": 0.0,
+          "empty_pool_rejection": 0.0,
+          "accepted_only_f1": 0.2517151675485009
+        },
+        "paired_diffs": {
+          "minus_complete_v1_f1": {
+            "difference": 0.000185,
+            "lo": -0.029595,
+            "hi": 0.029705,
+            "n_pools": 60
+          },
+          "minus_quantile_gated_v2_f1": {
+            "difference": 0.105556,
+            "lo": 0.060896,
+            "hi": 0.154287,
+            "n_pools": 60
+          },
+          "minus_base_hard_cutoff_f1": {
+            "difference": 0.065789,
+            "lo": -0.016,
+            "hi": 0.137791,
+            "n_pools": 60
+          }
+        }
+      },
+      "kernel_prob_then_util": {
+        "metrics": {
+          "f1": 0.27651234567901234,
+          "precision": 0.24037037037037037,
+          "recall": 0.39166666666666666,
+          "ndcg": 0.3467350259737173,
+          "slot_hit": 0.2162962962962963,
+          "hard_rate": 0.3625925925925926,
+          "rejection": 0
+        },
+        "risk_coverage": {
+          "overall_f1": 0.2765123456790123,
+          "coverage": 1.0,
+          "false_rejection_rate": 0.0,
+          "empty_pool_rejection": 0.0,
+          "accepted_only_f1": 0.2765123456790123
+        },
+        "paired_diffs": {
+          "minus_complete_v1_f1": {
+            "difference": 0.024982,
+            "lo": -0.027247,
+            "hi": 0.08697,
+            "n_pools": 60
+          },
+          "minus_quantile_gated_v2_f1": {
+            "difference": 0.130353,
+            "lo": 0.076375,
+            "hi": 0.197727,
+            "n_pools": 60
+          },
+          "minus_base_hard_cutoff_f1": {
+            "difference": 0.090586,
+            "lo": 0.020064,
+            "hi": 0.1582,
+            "n_pools": 60
+          }
+        }
+      },
+      "kernel_prob_times_util": {
+        "metrics": {
+          "f1": 0.2790388007054674,
+          "precision": 0.245,
+          "recall": 0.38796296296296295,
+          "ndcg": 0.3505535583349214,
+          "slot_hit": 0.21814814814814815,
+          "hard_rate": 0.34814814814814815,
+          "rejection": 0
+        },
+        "risk_coverage": {
+          "overall_f1": 0.2790388007054673,
+          "coverage": 1.0,
+          "false_rejection_rate": 0.0,
+          "empty_pool_rejection": 0.0,
+          "accepted_only_f1": 0.2790388007054673
+        },
+        "paired_diffs": {
+          "minus_complete_v1_f1": {
+            "difference": 0.027509,
+            "lo": -0.026991,
+            "hi": 0.086681,
+            "n_pools": 60
+          },
+          "minus_quantile_gated_v2_f1": {
+            "difference": 0.132879,
+            "lo": 0.076117,
+            "hi": 0.198098,
+            "n_pools": 60
+          },
+          "minus_base_hard_cutoff_f1": {
+            "difference": 0.093113,
+            "lo": 0.042162,
+            "hi": 0.141939,
+            "n_pools": 60
+          }
+        }
+      }
+    },
+    "mem2584_v2matched": {
+      "knn_prob_then_util": {
+        "metrics": {
+          "f1": 0.24662257495590828,
+          "precision": 0.20944444444444443,
+          "recall": 0.36944444444444446,
+          "ndcg": 0.32465574377193995,
+          "slot_hit": 0.2048148148148148,
+          "hard_rate": 0.34888888888888886,
+          "rejection": 0
+        },
+        "risk_coverage": {
+          "overall_f1": 0.24662257495590828,
+          "coverage": 1.0,
+          "false_rejection_rate": 0.0,
+          "empty_pool_rejection": 0.0,
+          "accepted_only_f1": 0.24662257495590828
+        },
+        "paired_diffs": {
+          "minus_complete_v1_f1": {
+            "difference": -0.004907,
+            "lo": -0.041954,
+            "hi": 0.029738,
+            "n_pools": 60
+          },
+          "minus_quantile_gated_v2_f1": {
+            "difference": 0.100463,
+            "lo": 0.063746,
+            "hi": 0.14187,
+            "n_pools": 60
+          },
+          "minus_base_hard_cutoff_f1": {
+            "difference": 0.060697,
+            "lo": -0.015281,
+            "hi": 0.124451,
+            "n_pools": 60
+          }
+        }
+      },
+      "knn_prob_times_util": {
+        "metrics": {
+          "f1": 0.2601851851851852,
+          "precision": 0.22185185185185186,
+          "recall": 0.38657407407407407,
+          "ndcg": 0.33471329475969064,
+          "slot_hit": 0.21444444444444444,
+          "hard_rate": 0.3377777777777778,
+          "rejection": 0
+        },
+        "risk_coverage": {
+          "overall_f1": 0.2601851851851852,
+          "coverage": 1.0,
+          "false_rejection_rate": 0.0,
+          "empty_pool_rejection": 0.0,
+          "accepted_only_f1": 0.2601851851851852
+        },
+        "paired_diffs": {
+          "minus_complete_v1_f1": {
+            "difference": 0.008655,
+            "lo": -0.021004,
+            "hi": 0.041664,
+            "n_pools": 60
+          },
+          "minus_quantile_gated_v2_f1": {
+            "difference": 0.114026,
+            "lo": 0.075402,
+            "hi": 0.158791,
+            "n_pools": 60
+          },
+          "minus_base_hard_cutoff_f1": {
+            "difference": 0.074259,
+            "lo": 0.002155,
+            "hi": 0.136043,
+            "n_pools": 60
+          }
+        }
+      },
+      "kernel_prob_then_util": {
+        "metrics": {
+          "f1": 0.24033509700176367,
+          "precision": 0.20425925925925925,
+          "recall": 0.35185185185185186,
+          "ndcg": 0.30726589497234635,
+          "slot_hit": 0.20148148148148148,
+          "hard_rate": 0.36444444444444446,
+          "rejection": 0
+        },
+        "risk_coverage": {
+          "overall_f1": 0.24033509700176361,
+          "coverage": 1.0,
+          "false_rejection_rate": 0.0,
+          "empty_pool_rejection": 0.0,
+          "accepted_only_f1": 0.24033509700176361
+        },
+        "paired_diffs": {
+          "minus_complete_v1_f1": {
+            "difference": -0.011195,
+            "lo": -0.052207,
+            "hi": 0.031325,
+            "n_pools": 60
+          },
+          "minus_quantile_gated_v2_f1": {
+            "difference": 0.094175,
+            "lo": 0.053721,
+            "hi": 0.139451,
+            "n_pools": 60
+          },
+          "minus_base_hard_cutoff_f1": {
+            "difference": 0.054409,
+            "lo": -0.025175,
+            "hi": 0.128274,
+            "n_pools": 60
+          }
+        }
+      },
+      "kernel_prob_times_util": {
+        "metrics": {
+          "f1": 0.2738536155202822,
+          "precision": 0.23925925925925925,
+          "recall": 0.3824074074074074,
+          "ndcg": 0.3435764844222858,
+          "slot_hit": 0.21518518518518517,
+          "hard_rate": 0.34518518518518515,
+          "rejection": 0
+        },
+        "risk_coverage": {
+          "overall_f1": 0.27385361552028226,
+          "coverage": 1.0,
+          "false_rejection_rate": 0.0,
+          "empty_pool_rejection": 0.0,
+          "accepted_only_f1": 0.27385361552028226
+        },
+        "paired_diffs": {
+          "minus_complete_v1_f1": {
+            "difference": 0.022324,
+            "lo": -0.030724,
+            "hi": 0.080094,
+            "n_pools": 60
+          },
+          "minus_quantile_gated_v2_f1": {
+            "difference": 0.127694,
+            "lo": 0.073792,
+            "hi": 0.19111,
+            "n_pools": 60
+          },
+          "minus_base_hard_cutoff_f1": {
+            "difference": 0.087928,
+            "lo": 0.035065,
+            "hi": 0.14123,
+            "n_pools": 60
+          }
+        }
+      }
+    }
+  },
+  "jarvis_transfer": {
+    "mem920_v1matched": {
+      "knn_prob_then_util": {
+        "K1_all": {
+          "dataset": "JARVIS_K1_all",
+          "memory_bank": "mem920_v1matched",
+          "estimator": "knn",
+          "selected_param": 31,
+          "rank_mode": "prob_then_util",
+          "hit_pool_rate": 0.203881,
+          "raw_hit_pool_rate": 0.174623,
+          "heur_hit_pool_rate": 0.172652,
+          "diff_vs_raw": 0.029258,
+          "diff_vs_raw_lo": 0.017247,
+          "diff_vs_raw_hi": 0.041269,
+          "mcnemar_wins_vs_raw": 233,
+          "mcnemar_losses_vs_raw": 138,
+          "mcnemar_p_vs_raw": 9.302452253534648e-07,
+          "diff_vs_heur": 0.031229,
+          "diff_vs_heur_lo": 0.022666,
+          "diff_vs_heur_hi": 0.039914,
+          "n_pools": 3247
+        },
+        "K1_narrow": {
+          "dataset": "JARVIS_K1_narrow",
+          "memory_bank": "mem920_v1matched",
+          "estimator": "knn",
+          "selected_param": 31,
+          "rank_mode": "prob_then_util",
+          "hit_pool_rate": 0.133412,
+          "raw_hit_pool_rate": 0.097809,
+          "heur_hit_pool_rate": 0.095462,
+          "diff_vs_raw": 0.035603,
+          "diff_vs_raw_lo": 0.022692,
+          "diff_vs_raw_hi": 0.050078,
+          "mcnemar_wins_vs_raw": 201,
+          "mcnemar_losses_vs_raw": 110,
+          "mcnemar_p_vs_raw": 2.765529586623971e-07,
+          "diff_vs_heur": 0.03795,
+          "diff_vs_heur_lo": 0.027854,
+          "diff_vs_heur_hi": 0.048594,
+          "n_pools": 2556
+        },
+        "K1_wide": {
+          "dataset": "JARVIS_K1_wide",
+          "memory_bank": "mem920_v1matched",
+          "estimator": "knn",
+          "selected_param": 31,
+          "rank_mode": "prob_then_util",
+          "hit_pool_rate": 0.464544,
+          "raw_hit_pool_rate": 0.458755,
+          "heur_hit_pool_rate": 0.458177,
+          "diff_vs_raw": 0.005789,
+          "diff_vs_raw_lo": -0.017366,
+          "diff_vs_raw_hi": 0.027496,
+          "mcnemar_wins_vs_raw": 32,
+          "mcnemar_losses_vs_raw": 28,
+          "mcnemar_p_vs_raw": 0.6988834276200058,
+          "diff_vs_heur": 0.006368,
+          "diff_vs_heur_lo": -0.004052,
+          "diff_vs_heur_hi": 0.016787,
+          "n_pools": 691
+        },
+        "K3_all": {
+          "dataset": "JARVIS_K3_all",
+          "memory_bank": "mem920_v1matched",
+          "estimator": "knn",
+          "selected_param": 31,
+          "rank_mode": "prob_then_util",
+          "hit_pool_rate": 0.331075,
+          "raw_hit_pool_rate": 0.26178,
+          "heur_hit_pool_rate": 0.30385,
+          "diff_vs_raw": 0.069295,
+          "diff_vs_raw_lo": 0.056968,
+          "diff_vs_raw_hi": 0.081614,
+          "mcnemar_wins_vs_raw": 339,
+          "mcnemar_losses_vs_raw": 114,
+          "mcnemar_p_vs_raw": 5.4106158818117856e-27,
+          "diff_vs_heur": 0.027225,
+          "diff_vs_heur_lo": 0.018848,
+          "diff_vs_heur_hi": 0.036095,
+          "n_pools": 3247
+        },
+        "K3_narrow": {
+          "dataset": "JARVIS_K3_narrow",
+          "memory_bank": "mem920_v1matched",
+          "estimator": "knn",
+          "selected_param": 31,
+          "rank_mode": "prob_then_util",
+          "hit_pool_rate": 0.244523,
+          "raw_hit_pool_rate": 0.161972,
+          "heur_hit_pool_rate": 0.210016,
+          "diff_vs_raw": 0.082551,
+          "diff_vs_raw_lo": 0.068075,
+          "diff_vs_raw_hi": 0.097809,
+          "mcnemar_wins_vs_raw": 313,
+          "mcnemar_losses_vs_raw": 102,
+          "mcnemar_p_vs_raw": 5.1020679871635255e-26,
+          "diff_vs_heur": 0.034507,
+          "diff_vs_heur_lo": 0.023709,
+          "diff_vs_heur_hi": 0.045227,
+          "n_pools": 2556
+        },
+        "K3_wide": {
+          "dataset": "JARVIS_K3_wide",
+          "memory_bank": "mem920_v1matched",
+          "estimator": "knn",
+          "selected_param": 31,
+          "rank_mode": "prob_then_util",
+          "hit_pool_rate": 0.65123,
+          "raw_hit_pool_rate": 0.63097,
+          "heur_hit_pool_rate": 0.650941,
+          "diff_vs_raw": 0.02026,
+          "diff_vs_raw_lo": 0.002894,
+          "diff_vs_raw_hi": 0.037627,
+          "mcnemar_wins_vs_raw": 26,
+          "mcnemar_losses_vs_raw": 12,
+          "mcnemar_p_vs_raw": 0.03355243967962451,
+          "diff_vs_heur": 0.000289,
+          "diff_vs_heur_lo": -0.007236,
+          "diff_vs_heur_hi": 0.007525,
+          "n_pools": 691
+        }
+      },
+      "knn_prob_times_util": {
+        "K1_all": {
+          "dataset": "JARVIS_K1_all",
+          "memory_bank": "mem920_v1matched",
+          "estimator": "knn",
+          "selected_param": 31,
+          "rank_mode": "prob_times_util",
+          "hit_pool_rate": 0.204804,
+          "raw_hit_pool_rate": 0.174623,
+          "heur_hit_pool_rate": 0.172652,
+          "diff_vs_raw": 0.030182,
+          "diff_vs_raw_lo": 0.018787,
+          "diff_vs_raw_hi": 0.041885,
+          "mcnemar_wins_vs_raw": 226,
+          "mcnemar_losses_vs_raw": 128,
+          "mcnemar_p_vs_raw": 2.1323777929097325e-07,
+          "diff_vs_heur": 0.032153,
+          "diff_vs_heur_lo": 0.023836,
+          "diff_vs_heur_hi": 0.040899,
+          "n_pools": 3247
+        },
+        "K1_narrow": {
+          "dataset": "JARVIS_K1_narrow",
+          "memory_bank": "mem920_v1matched",
+          "estimator": "knn",
+          "selected_param": 31,
+          "rank_mode": "prob_times_util",
+          "hit_pool_rate": 0.134585,
+          "raw_hit_pool_rate": 0.097809,
+          "heur_hit_pool_rate": 0.095462,
+          "diff_vs_raw": 0.036776,
+          "diff_vs_raw_lo": 0.023865,
+          "diff_vs_raw_hi": 0.050469,
+          "mcnemar_wins_vs_raw": 197,
+          "mcnemar_losses_vs_raw": 103,
+          "mcnemar_p_vs_raw": 6.219210238267972e-08,
+          "diff_vs_heur": 0.039124,
+          "diff_vs_heur_lo": 0.029261,
+          "diff_vs_heur_hi": 0.049219,
+          "n_pools": 2556
+        },
+        "K1_wide": {
+          "dataset": "JARVIS_K1_wide",
+          "memory_bank": "mem920_v1matched",
+          "estimator": "knn",
+          "selected_param": 31,
+          "rank_mode": "prob_times_util",
+          "hit_pool_rate": 0.464544,
+          "raw_hit_pool_rate": 0.458755,
+          "heur_hit_pool_rate": 0.458177,
+          "diff_vs_raw": 0.005789,
+          "diff_vs_raw_lo": -0.015919,
+          "diff_vs_raw_hi": 0.027496,
+          "mcnemar_wins_vs_raw": 29,
+          "mcnemar_losses_vs_raw": 25,
+          "mcnemar_p_vs_raw": 0.6834892282353371,
+          "diff_vs_heur": 0.006368,
+          "diff_vs_heur_lo": -0.00348,
+          "diff_vs_heur_hi": 0.016208,
+          "n_pools": 691
+        },
+        "K3_all": {
+          "dataset": "JARVIS_K3_all",
+          "memory_bank": "mem920_v1matched",
+          "estimator": "knn",
+          "selected_param": 31,
+          "rank_mode": "prob_times_util",
+          "hit_pool_rate": 0.332615,
+          "raw_hit_pool_rate": 0.26178,
+          "heur_hit_pool_rate": 0.30385,
+          "diff_vs_raw": 0.070835,
+          "diff_vs_raw_lo": 0.058824,
+          "diff_vs_raw_hi": 0.083154,
+          "mcnemar_wins_vs_raw": 337,
+          "mcnemar_losses_vs_raw": 107,
+          "mcnemar_p_vs_raw": 8.636241431426745e-29,
+          "diff_vs_heur": 0.028765,
+          "diff_vs_heur_lo": 0.02045,
+          "diff_vs_heur_hi": 0.037513,
+          "n_pools": 3247
+        },
+        "K3_narrow": {
+          "dataset": "JARVIS_K3_narrow",
+          "memory_bank": "mem920_v1matched",
+          "estimator": "knn",
+          "selected_param": 31,
+          "rank_mode": "prob_times_util",
+          "hit_pool_rate": 0.246088,
+          "raw_hit_pool_rate": 0.161972,
+          "heur_hit_pool_rate": 0.210016,
+          "diff_vs_raw": 0.084116,
+          "diff_vs_raw_lo": 0.06964,
+          "diff_vs_raw_hi": 0.099374,
+          "mcnemar_wins_vs_raw": 311,
+          "mcnemar_losses_vs_raw": 96,
+          "mcnemar_p_vs_raw": 1.467486763096694e-27,
+          "diff_vs_heur": 0.036072,
+          "diff_vs_heur_lo": 0.02535,
+          "diff_vs_heur_hi": 0.046794,
+          "n_pools": 2556
+        },
+        "K3_wide": {
+          "dataset": "JARVIS_K3_wide",
+          "memory_bank": "mem920_v1matched",
+          "estimator": "knn",
+          "selected_param": 31,
+          "rank_mode": "prob_times_util",
+          "hit_pool_rate": 0.652677,
+          "raw_hit_pool_rate": 0.63097,
+          "heur_hit_pool_rate": 0.650941,
+          "diff_vs_raw": 0.021708,
+          "diff_vs_raw_lo": 0.005789,
+          "diff_vs_raw_hi": 0.039074,
+          "mcnemar_wins_vs_raw": 26,
+          "mcnemar_losses_vs_raw": 11,
+          "mcnemar_p_vs_raw": 0.020073851919732988,
+          "diff_vs_heur": 0.001737,
+          "diff_vs_heur_lo": -0.006085,
+          "diff_vs_heur_hi": 0.009841,
+          "n_pools": 691
+        }
+      },
+      "kernel_prob_then_util": {
+        "K1_all": {
+          "dataset": "JARVIS_K1_all",
+          "memory_bank": "mem920_v1matched",
+          "estimator": "kernel",
+          "selected_param": 3.0,
+          "rank_mode": "prob_then_util",
+          "hit_pool_rate": 0.107792,
+          "raw_hit_pool_rate": 0.174623,
+          "heur_hit_pool_rate": 0.172652,
+          "diff_vs_raw": -0.066831,
+          "diff_vs_raw_lo": -0.078534,
+          "diff_vs_raw_hi": -0.055436,
+          "mcnemar_wins_vs_raw": 69,
+          "mcnemar_losses_vs_raw": 286,
+          "mcnemar_p_vs_raw": 1.6281757185164964e-32,
+          "diff_vs_heur": -0.06486,
+          "diff_vs_heur_lo": -0.073854,
+          "diff_vs_heur_hi": -0.055251,
+          "n_pools": 3247
+        },
+        "K1_narrow": {
+          "dataset": "JARVIS_K1_narrow",
+          "memory_bank": "mem920_v1matched",
+          "estimator": "kernel",
+          "selected_param": 3.0,
+          "rank_mode": "prob_then_util",
+          "hit_pool_rate": 0.012911,
+          "raw_hit_pool_rate": 0.097809,
+          "heur_hit_pool_rate": 0.095462,
+          "diff_vs_raw": -0.084898,
+          "diff_vs_raw_lo": -0.097418,
+          "diff_vs_raw_hi": -0.072379,
+          "mcnemar_wins_vs_raw": 30,
+          "mcnemar_losses_vs_raw": 247,
+          "mcnemar_p_vs_raw": 1.3017985952701957e-43,
+          "diff_vs_heur": -0.082551,
+          "diff_vs_heur_lo": -0.093427,
+          "diff_vs_heur_hi": -0.071829,
+          "n_pools": 2556
+        },
+        "K1_wide": {
+          "dataset": "JARVIS_K1_wide",
+          "memory_bank": "mem920_v1matched",
+          "estimator": "kernel",
+          "selected_param": 3.0,
+          "rank_mode": "prob_then_util",
+          "hit_pool_rate": 0.458755,
+          "raw_hit_pool_rate": 0.458755,
+          "heur_hit_pool_rate": 0.458177,
+          "diff_vs_raw": 0.0,
+          "diff_vs_raw_lo": -0.024638,
+          "diff_vs_raw_hi": 0.024602,
+          "mcnemar_wins_vs_raw": 39,
+          "mcnemar_losses_vs_raw": 39,
+          "mcnemar_p_vs_raw": 1.0,
+          "diff_vs_heur": 0.000579,
+          "diff_vs_heur_lo": -0.017656,
+          "diff_vs_heur_hi": 0.018813,
+          "n_pools": 691
+        },
+        "K3_all": {
+          "dataset": "JARVIS_K3_all",
+          "memory_bank": "mem920_v1matched",
+          "estimator": "kernel",
+          "selected_param": 3.0,
+          "rank_mode": "prob_then_util",
+          "hit_pool_rate": 0.172159,
+          "raw_hit_pool_rate": 0.26178,
+          "heur_hit_pool_rate": 0.30385,
+          "diff_vs_raw": -0.089621,
+          "diff_vs_raw_lo": -0.103172,
+          "diff_vs_raw_hi": -0.075762,
+          "mcnemar_wins_vs_raw": 115,
+          "mcnemar_losses_vs_raw": 406,
+          "mcnemar_p_vs_raw": 4.6014054787559945e-39,
+          "diff_vs_heur": -0.131691,
+          "diff_vs_heur_lo": -0.144812,
+          "diff_vs_heur_hi": -0.118694,
+          "n_pools": 3247
+        },
+        "K3_narrow": {
+          "dataset": "JARVIS_K3_narrow",
+          "memory_bank": "mem920_v1matched",
+          "estimator": "kernel",
+          "selected_param": 3.0,
+          "rank_mode": "prob_then_util",
+          "hit_pool_rate": 0.041862,
+          "raw_hit_pool_rate": 0.161972,
+          "heur_hit_pool_rate": 0.210016,
+          "diff_vs_raw": -0.12011,
+          "diff_vs_raw_lo": -0.136541,
+          "diff_vs_raw_hi": -0.10446,
+          "mcnemar_wins_vs_raw": 85,
+          "mcnemar_losses_vs_raw": 392,
+          "mcnemar_p_vs_raw": 3.7843536158807725e-48,
+          "diff_vs_heur": -0.168153,
+          "diff_vs_heur_lo": -0.184118,
+          "diff_vs_heur_hi": -0.152426,
+          "n_pools": 2556
+        },
+        "K3_wide": {
+          "dataset": "JARVIS_K3_wide",
+          "memory_bank": "mem920_v1matched",
+          "estimator": "kernel",
+          "selected_param": 3.0,
+          "rank_mode": "prob_then_util",
+          "hit_pool_rate": 0.654124,
+          "raw_hit_pool_rate": 0.63097,
+          "heur_hit_pool_rate": 0.650941,
+          "diff_vs_raw": 0.023155,
+          "diff_vs_raw_lo": 0.004342,
+          "diff_vs_raw_hi": 0.041968,
+          "mcnemar_wins_vs_raw": 30,
+          "mcnemar_losses_vs_raw": 14,
+          "mcnemar_p_vs_raw": 0.022628841205914796,
+          "diff_vs_heur": 0.003184,
+          "diff_vs_heur_lo": -0.006368,
+          "diff_vs_heur_hi": 0.013025,
+          "n_pools": 691
+        }
+      },
+      "kernel_prob_times_util": {
+        "K1_all": {
+          "dataset": "JARVIS_K1_all",
+          "memory_bank": "mem920_v1matched",
+          "estimator": "kernel",
+          "selected_param": 3.0,
+          "rank_mode": "prob_times_util",
+          "hit_pool_rate": 0.183554,
+          "raw_hit_pool_rate": 0.174623,
+          "heur_hit_pool_rate": 0.172652,
+          "diff_vs_raw": 0.008931,
+          "diff_vs_raw_lo": 0.000616,
+          "diff_vs_raw_hi": 0.016939,
+          "mcnemar_wins_vs_raw": 105,
+          "mcnemar_losses_vs_raw": 76,
+          "mcnemar_p_vs_raw": 0.03712027545039736,
+          "diff_vs_heur": 0.010902,
+          "diff_vs_heur_lo": 0.003263,
+          "diff_vs_heur_hi": 0.019096,
+          "n_pools": 3247
+        },
+        "K1_narrow": {
+          "dataset": "JARVIS_K1_narrow",
+          "memory_bank": "mem920_v1matched",
+          "estimator": "kernel",
+          "selected_param": 3.0,
+          "rank_mode": "prob_times_util",
+          "hit_pool_rate": 0.106025,
+          "raw_hit_pool_rate": 0.097809,
+          "heur_hit_pool_rate": 0.095462,
+          "diff_vs_raw": 0.008216,
+          "diff_vs_raw_lo": -0.000391,
+          "diff_vs_raw_hi": 0.017214,
+          "mcnemar_wins_vs_raw": 76,
+          "mcnemar_losses_vs_raw": 55,
+          "mcnemar_p_vs_raw": 0.08016994071057776,
+          "diff_vs_heur": 0.010563,
+          "diff_vs_heur_lo": 0.001872,
+          "diff_vs_heur_hi": 0.019092,
+          "n_pools": 2556
+        },
+        "K1_wide": {
+          "dataset": "JARVIS_K1_wide",
+          "memory_bank": "mem920_v1matched",
+          "estimator": "kernel",
+          "selected_param": 3.0,
+          "rank_mode": "prob_times_util",
+          "hit_pool_rate": 0.470333,
+          "raw_hit_pool_rate": 0.458755,
+          "heur_hit_pool_rate": 0.458177,
+          "diff_vs_raw": 0.011577,
+          "diff_vs_raw_lo": -0.008683,
+          "diff_vs_raw_hi": 0.031838,
+          "mcnemar_wins_vs_raw": 29,
+          "mcnemar_losses_vs_raw": 21,
+          "mcnemar_p_vs_raw": 0.3222363203575469,
+          "diff_vs_heur": 0.012156,
+          "diff_vs_heur_lo": -0.00521,
+          "diff_vs_heur_hi": 0.029233,
+          "n_pools": 691
+        },
+        "K3_all": {
+          "dataset": "JARVIS_K3_all",
+          "memory_bank": "mem920_v1matched",
+          "estimator": "kernel",
+          "selected_param": 3.0,
+          "rank_mode": "prob_times_util",
+          "hit_pool_rate": 0.308901,
+          "raw_hit_pool_rate": 0.26178,
+          "heur_hit_pool_rate": 0.30385,
+          "diff_vs_raw": 0.04712,
+          "diff_vs_raw_lo": 0.037573,
+          "diff_vs_raw_hi": 0.056668,
+          "mcnemar_wins_vs_raw": 198,
+          "mcnemar_losses_vs_raw": 45,
+          "mcnemar_p_vs_raw": 4.436920212898382e-24,
+          "diff_vs_heur": 0.005051,
+          "diff_vs_heur_lo": -0.002217,
+          "diff_vs_heur_hi": 0.012813,
+          "n_pools": 3247
+        },
+        "K3_narrow": {
+          "dataset": "JARVIS_K3_narrow",
+          "memory_bank": "mem920_v1matched",
+          "estimator": "kernel",
+          "selected_param": 3.0,
+          "rank_mode": "prob_times_util",
+          "hit_pool_rate": 0.213615,
+          "raw_hit_pool_rate": 0.161972,
+          "heur_hit_pool_rate": 0.210016,
+          "diff_vs_raw": 0.051643,
+          "diff_vs_raw_lo": 0.040689,
+          "diff_vs_raw_hi": 0.062207,
+          "mcnemar_wins_vs_raw": 169,
+          "mcnemar_losses_vs_raw": 37,
+          "mcnemar_p_vs_raw": 2.3631482516384632e-21,
+          "diff_vs_heur": 0.003599,
+          "diff_vs_heur_lo": -0.005323,
+          "diff_vs_heur_hi": 0.012676,
+          "n_pools": 2556
+        },
+        "K3_wide": {
+          "dataset": "JARVIS_K3_wide",
+          "memory_bank": "mem920_v1matched",
+          "estimator": "kernel",
+          "selected_param": 3.0,
+          "rank_mode": "prob_times_util",
+          "hit_pool_rate": 0.66136,
+          "raw_hit_pool_rate": 0.63097,
+          "heur_hit_pool_rate": 0.650941,
+          "diff_vs_raw": 0.030391,
+          "diff_vs_raw_lo": 0.014472,
+          "diff_vs_raw_hi": 0.047757,
+          "mcnemar_wins_vs_raw": 29,
+          "mcnemar_losses_vs_raw": 8,
+          "mcnemar_p_vs_raw": 0.0007528970600105822,
+          "diff_vs_heur": 0.01042,
+          "diff_vs_heur_lo": 0.000289,
+          "diff_vs_heur_hi": 0.021708,
+          "n_pools": 691
+        }
+      }
+    },
+    "mem2584_v2matched": {
+      "knn_prob_then_util": {
+        "K1_all": {
+          "dataset": "JARVIS_K1_all",
+          "memory_bank": "mem2584_v2matched",
+          "estimator": "knn",
+          "selected_param": 75,
+          "rank_mode": "prob_then_util",
+          "hit_pool_rate": 0.222667,
+          "raw_hit_pool_rate": 0.174623,
+          "heur_hit_pool_rate": 0.172652,
+          "diff_vs_raw": 0.048044,
+          "diff_vs_raw_lo": 0.036649,
+          "diff_vs_raw_hi": 0.059747,
+          "mcnemar_wins_vs_raw": 255,
+          "mcnemar_losses_vs_raw": 99,
+          "mcnemar_p_vs_raw": 5.393464477994113e-17,
+          "diff_vs_heur": 0.050015,
+          "diff_vs_heur_lo": 0.040898,
+          "diff_vs_heur_hi": 0.059934,
+          "n_pools": 3247
+        },
+        "K1_narrow": {
+          "dataset": "JARVIS_K1_narrow",
+          "memory_bank": "mem2584_v2matched",
+          "estimator": "knn",
+          "selected_param": 75,
+          "rank_mode": "prob_then_util",
+          "hit_pool_rate": 0.158451,
+          "raw_hit_pool_rate": 0.097809,
+          "heur_hit_pool_rate": 0.095462,
+          "diff_vs_raw": 0.060642,
+          "diff_vs_raw_lo": 0.048513,
+          "diff_vs_raw_hi": 0.073552,
+          "mcnemar_wins_vs_raw": 221,
+          "mcnemar_losses_vs_raw": 66,
+          "mcnemar_p_vs_raw": 1.037479532491802e-20,
+          "diff_vs_heur": 0.062989,
+          "diff_vs_heur_lo": 0.052347,
+          "diff_vs_heur_hi": 0.074022,
+          "n_pools": 2556
+        },
+        "K1_wide": {
+          "dataset": "JARVIS_K1_wide",
+          "memory_bank": "mem2584_v2matched",
+          "estimator": "knn",
+          "selected_param": 75,
+          "rank_mode": "prob_then_util",
+          "hit_pool_rate": 0.460203,
+          "raw_hit_pool_rate": 0.458755,
+          "heur_hit_pool_rate": 0.458177,
+          "diff_vs_raw": 0.001447,
+          "diff_vs_raw_lo": -0.021708,
+          "diff_vs_raw_hi": 0.024602,
+          "mcnemar_wins_vs_raw": 34,
+          "mcnemar_losses_vs_raw": 33,
+          "mcnemar_p_vs_raw": 1.0,
+          "diff_vs_heur": 0.002026,
+          "diff_vs_heur_lo": -0.013603,
+          "diff_vs_heur_hi": 0.016795,
+          "n_pools": 691
+        },
+        "K3_all": {
+          "dataset": "JARVIS_K3_all",
+          "memory_bank": "mem2584_v2matched",
+          "estimator": "knn",
+          "selected_param": 75,
+          "rank_mode": "prob_then_util",
+          "hit_pool_rate": 0.351093,
+          "raw_hit_pool_rate": 0.26178,
+          "heur_hit_pool_rate": 0.30385,
+          "diff_vs_raw": 0.089313,
+          "diff_vs_raw_lo": 0.07761,
+          "diff_vs_raw_hi": 0.101632,
+          "mcnemar_wins_vs_raw": 362,
+          "mcnemar_losses_vs_raw": 72,
+          "mcnemar_p_vs_raw": 1.4151580481323708e-47,
+          "diff_vs_heur": 0.047244,
+          "diff_vs_heur_lo": 0.038311,
+          "diff_vs_heur_hi": 0.056731,
+          "n_pools": 3247
+        },
+        "K3_narrow": {
+          "dataset": "JARVIS_K3_narrow",
+          "memory_bank": "mem2584_v2matched",
+          "estimator": "knn",
+          "selected_param": 75,
+          "rank_mode": "prob_then_util",
+          "hit_pool_rate": 0.270736,
+          "raw_hit_pool_rate": 0.161972,
+          "heur_hit_pool_rate": 0.210016,
+          "diff_vs_raw": 0.108764,
+          "diff_vs_raw_lo": 0.094679,
+          "diff_vs_raw_hi": 0.124022,
+          "mcnemar_wins_vs_raw": 336,
+          "mcnemar_losses_vs_raw": 58,
+          "mcnemar_p_vs_raw": 1.063380929223476e-48,
+          "diff_vs_heur": 0.06072,
+          "diff_vs_heur_lo": 0.049216,
+          "diff_vs_heur_hi": 0.071909,
+          "n_pools": 2556
+        },
+        "K3_wide": {
+          "dataset": "JARVIS_K3_wide",
+          "memory_bank": "mem2584_v2matched",
+          "estimator": "knn",
+          "selected_param": 75,
+          "rank_mode": "prob_then_util",
+          "hit_pool_rate": 0.648336,
+          "raw_hit_pool_rate": 0.63097,
+          "heur_hit_pool_rate": 0.650941,
+          "diff_vs_raw": 0.017366,
+          "diff_vs_raw_lo": 0.0,
+          "diff_vs_raw_hi": 0.034732,
+          "mcnemar_wins_vs_raw": 26,
+          "mcnemar_losses_vs_raw": 14,
+          "mcnemar_p_vs_raw": 0.0806904677519924,
+          "diff_vs_heur": -0.002605,
+          "diff_vs_heur_lo": -0.014479,
+          "diff_vs_heur_hi": 0.009262,
+          "n_pools": 691
+        }
+      },
+      "knn_prob_times_util": {
+        "K1_all": {
+          "dataset": "JARVIS_K1_all",
+          "memory_bank": "mem2584_v2matched",
+          "estimator": "knn",
+          "selected_param": 75,
+          "rank_mode": "prob_times_util",
+          "hit_pool_rate": 0.224207,
+          "raw_hit_pool_rate": 0.174623,
+          "heur_hit_pool_rate": 0.172652,
+          "diff_vs_raw": 0.049584,
+          "diff_vs_raw_lo": 0.038805,
+          "diff_vs_raw_hi": 0.060671,
+          "mcnemar_wins_vs_raw": 244,
+          "mcnemar_losses_vs_raw": 83,
+          "mcnemar_p_vs_raw": 1.5742990955592783e-19,
+          "diff_vs_heur": 0.051555,
+          "diff_vs_heur_lo": 0.042439,
+          "diff_vs_heur_hi": 0.061349,
+          "n_pools": 3247
+        },
+        "K1_narrow": {
+          "dataset": "JARVIS_K1_narrow",
+          "memory_bank": "mem2584_v2matched",
+          "estimator": "knn",
+          "selected_param": 75,
+          "rank_mode": "prob_times_util",
+          "hit_pool_rate": 0.158059,
+          "raw_hit_pool_rate": 0.097809,
+          "heur_hit_pool_rate": 0.095462,
+          "diff_vs_raw": 0.06025,
+          "diff_vs_raw_lo": 0.048513,
+          "diff_vs_raw_hi": 0.07277,
+          "mcnemar_wins_vs_raw": 216,
+          "mcnemar_losses_vs_raw": 62,
+          "mcnemar_p_vs_raw": 3.912645877016488e-21,
+          "diff_vs_heur": 0.062598,
+          "diff_vs_heur_lo": 0.051719,
+          "diff_vs_heur_hi": 0.073865,
+          "n_pools": 2556
+        },
+        "K1_wide": {
+          "dataset": "JARVIS_K1_wide",
+          "memory_bank": "mem2584_v2matched",
+          "estimator": "knn",
+          "selected_param": 75,
+          "rank_mode": "prob_times_util",
+          "hit_pool_rate": 0.468886,
+          "raw_hit_pool_rate": 0.458755,
+          "heur_hit_pool_rate": 0.458177,
+          "diff_vs_raw": 0.01013,
+          "diff_vs_raw_lo": -0.01013,
+          "diff_vs_raw_hi": 0.030391,
+          "mcnemar_wins_vs_raw": 28,
+          "mcnemar_losses_vs_raw": 21,
+          "mcnemar_p_vs_raw": 0.3916029105474905,
+          "diff_vs_heur": 0.010709,
+          "diff_vs_heur_lo": -0.002605,
+          "diff_vs_heur_hi": 0.025181,
+          "n_pools": 691
+        },
+        "K3_all": {
+          "dataset": "JARVIS_K3_all",
+          "memory_bank": "mem2584_v2matched",
+          "estimator": "knn",
+          "selected_param": 75,
+          "rank_mode": "prob_times_util",
+          "hit_pool_rate": 0.351709,
+          "raw_hit_pool_rate": 0.26178,
+          "heur_hit_pool_rate": 0.30385,
+          "diff_vs_raw": 0.089929,
+          "diff_vs_raw_lo": 0.078226,
+          "diff_vs_raw_hi": 0.102248,
+          "mcnemar_wins_vs_raw": 359,
+          "mcnemar_losses_vs_raw": 67,
+          "mcnemar_p_vs_raw": 2.3896538844338658e-49,
+          "diff_vs_heur": 0.04786,
+          "diff_vs_heur_lo": 0.038802,
+          "diff_vs_heur_hi": 0.056977,
+          "n_pools": 3247
+        },
+        "K3_narrow": {
+          "dataset": "JARVIS_K3_narrow",
+          "memory_bank": "mem2584_v2matched",
+          "estimator": "knn",
+          "selected_param": 75,
+          "rank_mode": "prob_times_util",
+          "hit_pool_rate": 0.270344,
+          "raw_hit_pool_rate": 0.161972,
+          "heur_hit_pool_rate": 0.210016,
+          "diff_vs_raw": 0.108372,
+          "diff_vs_raw_lo": 0.094288,
+          "diff_vs_raw_hi": 0.123239,
+          "mcnemar_wins_vs_raw": 332,
+          "mcnemar_losses_vs_raw": 55,
+          "mcnemar_p_vs_raw": 2.2395437673903377e-49,
+          "diff_vs_heur": 0.060329,
+          "diff_vs_heur_lo": 0.049059,
+          "diff_vs_heur_hi": 0.071363,
+          "n_pools": 2556
+        },
+        "K3_wide": {
+          "dataset": "JARVIS_K3_wide",
+          "memory_bank": "mem2584_v2matched",
+          "estimator": "knn",
+          "selected_param": 75,
+          "rank_mode": "prob_times_util",
+          "hit_pool_rate": 0.652677,
+          "raw_hit_pool_rate": 0.63097,
+          "heur_hit_pool_rate": 0.650941,
+          "diff_vs_raw": 0.021708,
+          "diff_vs_raw_lo": 0.004342,
+          "diff_vs_raw_hi": 0.039074,
+          "mcnemar_wins_vs_raw": 27,
+          "mcnemar_losses_vs_raw": 12,
+          "mcnemar_p_vs_raw": 0.023702702470473014,
+          "diff_vs_heur": 0.001737,
+          "diff_vs_heur_lo": -0.01013,
+          "diff_vs_heur_hi": 0.012742,
+          "n_pools": 691
+        }
+      },
+      "kernel_prob_then_util": {
+        "K1_all": {
+          "dataset": "JARVIS_K1_all",
+          "memory_bank": "mem2584_v2matched",
+          "estimator": "kernel",
+          "selected_param": 3.0,
+          "rank_mode": "prob_then_util",
+          "hit_pool_rate": 0.10964,
+          "raw_hit_pool_rate": 0.174623,
+          "heur_hit_pool_rate": 0.172652,
+          "diff_vs_raw": -0.064983,
+          "diff_vs_raw_lo": -0.076378,
+          "diff_vs_raw_hi": -0.053896,
+          "mcnemar_wins_vs_raw": 63,
+          "mcnemar_losses_vs_raw": 274,
+          "mcnemar_p_vs_raw": 1.6631591933020354e-32,
+          "diff_vs_heur": -0.063012,
+          "diff_vs_heur_lo": -0.071451,
+          "diff_vs_heur_hi": -0.054142,
+          "n_pools": 3247
+        },
+        "K1_narrow": {
+          "dataset": "JARVIS_K1_narrow",
+          "memory_bank": "mem2584_v2matched",
+          "estimator": "kernel",
+          "selected_param": 3.0,
+          "rank_mode": "prob_then_util",
+          "hit_pool_rate": 0.015258,
+          "raw_hit_pool_rate": 0.097809,
+          "heur_hit_pool_rate": 0.095462,
+          "diff_vs_raw": -0.082551,
+          "diff_vs_raw_lo": -0.094298,
+          "diff_vs_raw_hi": -0.071205,
+          "mcnemar_wins_vs_raw": 20,
+          "mcnemar_losses_vs_raw": 231,
+          "mcnemar_p_vs_raw": 1.1250907427437526e-46,
+          "diff_vs_heur": -0.080203,
+          "diff_vs_heur_lo": -0.090219,
+          "diff_vs_heur_hi": -0.070499,
+          "n_pools": 2556
+        },
+        "K1_wide": {
+          "dataset": "JARVIS_K1_wide",
+          "memory_bank": "mem2584_v2matched",
+          "estimator": "kernel",
+          "selected_param": 3.0,
+          "rank_mode": "prob_then_util",
+          "hit_pool_rate": 0.458755,
+          "raw_hit_pool_rate": 0.458755,
+          "heur_hit_pool_rate": 0.458177,
+          "diff_vs_raw": 0.0,
+          "diff_vs_raw_lo": -0.026049,
+          "diff_vs_raw_hi": 0.026049,
+          "mcnemar_wins_vs_raw": 43,
+          "mcnemar_losses_vs_raw": 43,
+          "mcnemar_p_vs_raw": 1.0,
+          "diff_vs_heur": 0.000579,
+          "diff_vs_heur_lo": -0.019682,
+          "diff_vs_heur_hi": 0.02055,
+          "n_pools": 691
+        },
+        "K3_all": {
+          "dataset": "JARVIS_K3_all",
+          "memory_bank": "mem2584_v2matched",
+          "estimator": "kernel",
+          "selected_param": 3.0,
+          "rank_mode": "prob_then_util",
+          "hit_pool_rate": 0.194333,
+          "raw_hit_pool_rate": 0.26178,
+          "heur_hit_pool_rate": 0.30385,
+          "diff_vs_raw": -0.067447,
+          "diff_vs_raw_lo": -0.078842,
+          "diff_vs_raw_hi": -0.056976,
+          "mcnemar_wins_vs_raw": 55,
+          "mcnemar_losses_vs_raw": 274,
+          "mcnemar_p_vs_raw": 4.1889979911925175e-36,
+          "diff_vs_heur": -0.109516,
+          "diff_vs_heur_lo": -0.120665,
+          "diff_vs_heur_hi": -0.098181,
+          "n_pools": 3247
+        },
+        "K3_narrow": {
+          "dataset": "JARVIS_K3_narrow",
+          "memory_bank": "mem2584_v2matched",
+          "estimator": "kernel",
+          "selected_param": 3.0,
+          "rank_mode": "prob_then_util",
+          "hit_pool_rate": 0.069249,
+          "raw_hit_pool_rate": 0.161972,
+          "heur_hit_pool_rate": 0.210016,
+          "diff_vs_raw": -0.092723,
+          "diff_vs_raw_lo": -0.10446,
+          "diff_vs_raw_hi": -0.080595,
+          "mcnemar_wins_vs_raw": 23,
+          "mcnemar_losses_vs_raw": 260,
+          "mcnemar_p_vs_raw": 5.358388169153152e-52,
+          "diff_vs_heur": -0.140767,
+          "diff_vs_heur_lo": -0.153991,
+          "diff_vs_heur_hi": -0.127074,
+          "n_pools": 2556
+        },
+        "K3_wide": {
+          "dataset": "JARVIS_K3_wide",
+          "memory_bank": "mem2584_v2matched",
+          "estimator": "kernel",
+          "selected_param": 3.0,
+          "rank_mode": "prob_then_util",
+          "hit_pool_rate": 0.657019,
+          "raw_hit_pool_rate": 0.63097,
+          "heur_hit_pool_rate": 0.650941,
+          "diff_vs_raw": 0.026049,
+          "diff_vs_raw_lo": 0.007236,
+          "diff_vs_raw_hi": 0.044863,
+          "mcnemar_wins_vs_raw": 32,
+          "mcnemar_losses_vs_raw": 14,
+          "mcnemar_p_vs_raw": 0.011351591436778108,
+          "diff_vs_heur": 0.006078,
+          "diff_vs_heur_lo": -0.004059,
+          "diff_vs_heur_hi": 0.017366,
+          "n_pools": 691
+        }
+      },
+      "kernel_prob_times_util": {
+        "K1_all": {
+          "dataset": "JARVIS_K1_all",
+          "memory_bank": "mem2584_v2matched",
+          "estimator": "kernel",
+          "selected_param": 3.0,
+          "rank_mode": "prob_times_util",
+          "hit_pool_rate": 0.178934,
+          "raw_hit_pool_rate": 0.174623,
+          "heur_hit_pool_rate": 0.172652,
+          "diff_vs_raw": 0.004312,
+          "diff_vs_raw_lo": -0.003696,
+          "diff_vs_raw_hi": 0.012011,
+          "mcnemar_wins_vs_raw": 91,
+          "mcnemar_losses_vs_raw": 77,
+          "mcnemar_p_vs_raw": 0.3158749116129897,
+          "diff_vs_heur": 0.006283,
+          "diff_vs_heur_lo": -0.001355,
+          "diff_vs_heur_hi": 0.013984,
+          "n_pools": 3247
+        },
+        "K1_narrow": {
+          "dataset": "JARVIS_K1_narrow",
+          "memory_bank": "mem2584_v2matched",
+          "estimator": "kernel",
+          "selected_param": 3.0,
+          "rank_mode": "prob_times_util",
+          "hit_pool_rate": 0.100939,
+          "raw_hit_pool_rate": 0.097809,
+          "heur_hit_pool_rate": 0.095462,
+          "diff_vs_raw": 0.00313,
+          "diff_vs_raw_lo": -0.005086,
+          "diff_vs_raw_hi": 0.011737,
+          "mcnemar_wins_vs_raw": 61,
+          "mcnemar_losses_vs_raw": 53,
+          "mcnemar_p_vs_raw": 0.5122548722298452,
+          "diff_vs_heur": 0.005477,
+          "diff_vs_heur_lo": -0.003286,
+          "diff_vs_heur_hi": 0.013304,
+          "n_pools": 2556
+        },
+        "K1_wide": {
+          "dataset": "JARVIS_K1_wide",
+          "memory_bank": "mem2584_v2matched",
+          "estimator": "kernel",
+          "selected_param": 3.0,
+          "rank_mode": "prob_times_util",
+          "hit_pool_rate": 0.467438,
+          "raw_hit_pool_rate": 0.458755,
+          "heur_hit_pool_rate": 0.458177,
+          "diff_vs_raw": 0.008683,
+          "diff_vs_raw_lo": -0.011577,
+          "diff_vs_raw_hi": 0.028944,
+          "mcnemar_wins_vs_raw": 30,
+          "mcnemar_losses_vs_raw": 24,
+          "mcnemar_p_vs_raw": 0.49661743531793345,
+          "diff_vs_heur": 0.009262,
+          "diff_vs_heur_lo": -0.007815,
+          "diff_vs_heur_hi": 0.026918,
+          "n_pools": 691
+        },
+        "K3_all": {
+          "dataset": "JARVIS_K3_all",
+          "memory_bank": "mem2584_v2matched",
+          "estimator": "kernel",
+          "selected_param": 3.0,
+          "rank_mode": "prob_times_util",
+          "hit_pool_rate": 0.303357,
+          "raw_hit_pool_rate": 0.26178,
+          "heur_hit_pool_rate": 0.30385,
+          "diff_vs_raw": 0.041577,
+          "diff_vs_raw_lo": 0.032646,
+          "diff_vs_raw_hi": 0.050508,
+          "mcnemar_wins_vs_raw": 180,
+          "mcnemar_losses_vs_raw": 45,
+          "mcnemar_p_vs_raw": 2.5793608864658932e-20,
+          "diff_vs_heur": -0.000493,
+          "diff_vs_heur_lo": -0.007824,
+          "diff_vs_heur_hi": 0.0069,
+          "n_pools": 3247
+        },
+        "K3_narrow": {
+          "dataset": "JARVIS_K3_narrow",
+          "memory_bank": "mem2584_v2matched",
+          "estimator": "kernel",
+          "selected_param": 3.0,
+          "rank_mode": "prob_times_util",
+          "hit_pool_rate": 0.207355,
+          "raw_hit_pool_rate": 0.161972,
+          "heur_hit_pool_rate": 0.210016,
+          "diff_vs_raw": 0.045383,
+          "diff_vs_raw_lo": 0.035603,
+          "diff_vs_raw_hi": 0.055556,
+          "mcnemar_wins_vs_raw": 151,
+          "mcnemar_losses_vs_raw": 35,
+          "mcnemar_p_vs_raw": 2.271773708901119e-18,
+          "diff_vs_heur": -0.00266,
+          "diff_vs_heur_lo": -0.011502,
+          "diff_vs_heur_hi": 0.006338,
+          "n_pools": 2556
+        },
+        "K3_wide": {
+          "dataset": "JARVIS_K3_wide",
+          "memory_bank": "mem2584_v2matched",
+          "estimator": "kernel",
+          "selected_param": 3.0,
+          "rank_mode": "prob_times_util",
+          "hit_pool_rate": 0.658466,
+          "raw_hit_pool_rate": 0.63097,
+          "heur_hit_pool_rate": 0.650941,
+          "diff_vs_raw": 0.027496,
+          "diff_vs_raw_lo": 0.011577,
+          "diff_vs_raw_hi": 0.044863,
+          "mcnemar_wins_vs_raw": 29,
+          "mcnemar_losses_vs_raw": 10,
+          "mcnemar_p_vs_raw": 0.0033778479119064286,
+          "diff_vs_heur": 0.007525,
+          "diff_vs_heur_lo": -0.002612,
+          "diff_vs_heur_hi": 0.018531,
+          "n_pools": 691
+        }
+      }
+    }
+  }
+}

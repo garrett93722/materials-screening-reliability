@@ -1,0 +1,418 @@
+{
+  "calibration_n": 1664,
+  "confirmation_n": 1680,
+  "models": {
+    "base": {
+      "g": {
+        "threshold_checked": "gap >= 3.0 eV",
+        "calibration_q90_radius": 1.937514,
+        "confirmation_mae": 0.80767,
+        "confirmation_rmse": 1.109726,
+        "confirmation_mean_signed_bias": 0.13918,
+        "empirical_90_coverage": 0.910714,
+        "median_interval_width": 2.982242,
+        "threshold_crossing_rate": 0.492262,
+        "decile_bins": [
+          {
+            "decile": 1,
+            "n": 168,
+            "mean_pred": 0.000866,
+            "mean_true": 0.004751,
+            "mean_signed_err": -0.003886,
+            "mae": 0.00555,
+            "coverage_90": 1.0
+          },
+          {
+            "decile": 2,
+            "n": 168,
+            "mean_pred": 0.05861,
+            "mean_true": 0.037638,
+            "mean_signed_err": 0.020972,
+            "mae": 0.085302,
+            "coverage_90": 1.0
+          },
+          {
+            "decile": 3,
+            "n": 168,
+            "mean_pred": 0.32458,
+            "mean_true": 0.192108,
+            "mean_signed_err": 0.132473,
+            "mae": 0.346952,
+            "coverage_90": 0.994048
+          },
+          {
+            "decile": 4,
+            "n": 168,
+            "mean_pred": 0.625887,
+            "mean_true": 0.407043,
+            "mean_signed_err": 0.218844,
+            "mae": 0.600504,
+            "coverage_90": 0.988095
+          },
+          {
+            "decile": 5,
+            "n": 168,
+            "mean_pred": 0.901468,
+            "mean_true": 0.554429,
+            "mean_signed_err": 0.347039,
+            "mae": 0.816757,
+            "coverage_90": 0.982143
+          },
+          {
+            "decile": 6,
+            "n": 168,
+            "mean_pred": 1.169181,
+            "mean_true": 0.904047,
+            "mean_signed_err": 0.265134,
+            "mae": 0.984533,
+            "coverage_90": 0.922619
+          },
+          {
+            "decile": 7,
+            "n": 168,
+            "mean_pred": 1.447583,
+            "mean_true": 1.357057,
+            "mean_signed_err": 0.090527,
+            "mae": 1.151971,
+            "coverage_90": 0.934524
+          },
+          {
+            "decile": 8,
+            "n": 168,
+            "mean_pred": 1.826021,
+            "mean_true": 1.61894,
+            "mean_signed_err": 0.207082,
+            "mae": 1.240252,
+            "coverage_90": 0.880952
+          },
+          {
+            "decile": 9,
+            "n": 168,
+            "mean_pred": 2.426249,
+            "mean_true": 2.254421,
+            "mean_signed_err": 0.171828,
+            "mae": 1.38162,
+            "coverage_90": 0.672619
+          },
+          {
+            "decile": 10,
+            "n": 168,
+            "mean_pred": 3.43886,
+            "mean_true": 3.497069,
+            "mean_signed_err": -0.058209,
+            "mae": 1.463259,
+            "coverage_90": 0.732143
+          }
+        ]
+      },
+      "h": {
+        "threshold_checked": "hull <= 0.05 eV/atom",
+        "calibration_q90_radius": 0.235554,
+        "confirmation_mae": 0.101772,
+        "confirmation_rmse": 0.191713,
+        "confirmation_mean_signed_bias": -0.01088,
+        "empirical_90_coverage": 0.902381,
+        "median_interval_width": 0.304873,
+        "threshold_crossing_rate": 0.909524,
+        "decile_bins": [
+          {
+            "decile": 1,
+            "n": 168,
+            "mean_pred": 0.008228,
+            "mean_true": 0.006918,
+            "mean_signed_err": 0.00131,
+            "mae": 0.013258,
+            "coverage_90": 1.0
+          },
+          {
+            "decile": 2,
+            "n": 168,
+            "mean_pred": 0.024674,
+            "mean_true": 0.016547,
+            "mean_signed_err": 0.008127,
+            "mae": 0.033879,
+            "coverage_90": 0.97619
+          },
+          {
+            "decile": 3,
+            "n": 168,
+            "mean_pred": 0.043396,
+            "mean_true": 0.026308,
+            "mean_signed_err": 0.017088,
+            "mae": 0.042196,
+            "coverage_90": 0.988095
+          },
+          {
+            "decile": 4,
+            "n": 168,
+            "mean_pred": 0.054788,
+            "mean_true": 0.046213,
+            "mean_signed_err": 0.008575,
+            "mae": 0.05301,
+            "coverage_90": 0.994048
+          },
+          {
+            "decile": 5,
+            "n": 168,
+            "mean_pred": 0.063768,
+            "mean_true": 0.060282,
+            "mean_signed_err": 0.003487,
+            "mae": 0.064015,
+            "coverage_90": 0.970238
+          },
+          {
+            "decile": 6,
+            "n": 168,
+            "mean_pred": 0.078294,
+            "mean_true": 0.091864,
+            "mean_signed_err": -0.01357,
+            "mae": 0.095104,
+            "coverage_90": 0.952381
+          },
+          {
+            "decile": 7,
+            "n": 168,
+            "mean_pred": 0.098418,
+            "mean_true": 0.131836,
+            "mean_signed_err": -0.033418,
+            "mae": 0.106862,
+            "coverage_90": 0.934524
+          },
+          {
+            "decile": 8,
+            "n": 168,
+            "mean_pred": 0.129915,
+            "mean_true": 0.119459,
+            "mean_signed_err": 0.010455,
+            "mae": 0.112844,
+            "coverage_90": 0.934524
+          },
+          {
+            "decile": 9,
+            "n": 168,
+            "mean_pred": 0.194439,
+            "mean_true": 0.219215,
+            "mean_signed_err": -0.024776,
+            "mae": 0.173652,
+            "coverage_90": 0.821429
+          },
+          {
+            "decile": 10,
+            "n": 168,
+            "mean_pred": 0.646641,
+            "mean_true": 0.732724,
+            "mean_signed_err": -0.086083,
+            "mae": 0.322896,
+            "coverage_90": 0.452381
+          }
+        ]
+      }
+    },
+    "strong": {
+      "g": {
+        "threshold_checked": "gap >= 3.0 eV",
+        "calibration_q90_radius": 1.746735,
+        "confirmation_mae": 0.603995,
+        "confirmation_rmse": 0.924777,
+        "confirmation_mean_signed_bias": 0.038591,
+        "empirical_90_coverage": 0.927976,
+        "median_interval_width": 2.48735,
+        "threshold_crossing_rate": 0.341667,
+        "decile_bins": [
+          {
+            "decile": 1,
+            "n": 168,
+            "mean_pred": 0.0,
+            "mean_true": 0.014726,
+            "mean_signed_err": -0.014726,
+            "mae": 0.014726,
+            "coverage_90": 1.0
+          },
+          {
+            "decile": 2,
+            "n": 168,
+            "mean_pred": 0.006826,
+            "mean_true": 0.015506,
+            "mean_signed_err": -0.00868,
+            "mae": 0.020964,
+            "coverage_90": 1.0
+          },
+          {
+            "decile": 3,
+            "n": 168,
+            "mean_pred": 0.081352,
+            "mean_true": 0.056875,
+            "mean_signed_err": 0.024477,
+            "mae": 0.115091,
+            "coverage_90": 1.0
+          },
+          {
+            "decile": 4,
+            "n": 168,
+            "mean_pred": 0.292191,
+            "mean_true": 0.208343,
+            "mean_signed_err": 0.083848,
+            "mae": 0.321786,
+            "coverage_90": 1.0
+          },
+          {
+            "decile": 5,
+            "n": 168,
+            "mean_pred": 0.569203,
+            "mean_true": 0.391281,
+            "mean_signed_err": 0.177922,
+            "mae": 0.515395,
+            "coverage_90": 0.988095
+          },
+          {
+            "decile": 6,
+            "n": 168,
+            "mean_pred": 0.919881,
+            "mean_true": 0.816273,
+            "mean_signed_err": 0.103608,
+            "mae": 0.78965,
+            "coverage_90": 0.964286
+          },
+          {
+            "decile": 7,
+            "n": 168,
+            "mean_pred": 1.280796,
+            "mean_true": 1.13693,
+            "mean_signed_err": 0.143866,
+            "mae": 0.942464,
+            "coverage_90": 0.952381
+          },
+          {
+            "decile": 8,
+            "n": 168,
+            "mean_pred": 1.76513,
+            "mean_true": 1.719673,
+            "mean_signed_err": 0.045457,
+            "mae": 1.088102,
+            "coverage_90": 0.809524
+          },
+          {
+            "decile": 9,
+            "n": 168,
+            "mean_pred": 2.404891,
+            "mean_true": 2.606249,
+            "mean_signed_err": -0.201358,
+            "mae": 1.098384,
+            "coverage_90": 0.755952
+          },
+          {
+            "decile": 10,
+            "n": 168,
+            "mean_pred": 3.893139,
+            "mean_true": 3.861647,
+            "mean_signed_err": 0.031492,
+            "mae": 1.133389,
+            "coverage_90": 0.809524
+          }
+        ]
+      },
+      "h": {
+        "threshold_checked": "hull <= 0.05 eV/atom",
+        "calibration_q90_radius": 0.210108,
+        "confirmation_mae": 0.071988,
+        "confirmation_rmse": 0.140141,
+        "confirmation_mean_signed_bias": -0.000172,
+        "empirical_90_coverage": 0.920238,
+        "median_interval_width": 0.263694,
+        "threshold_crossing_rate": 0.863095,
+        "decile_bins": [
+          {
+            "decile": 1,
+            "n": 168,
+            "mean_pred": 0.0,
+            "mean_true": 0.002356,
+            "mean_signed_err": -0.002356,
+            "mae": 0.002356,
+            "coverage_90": 1.0
+          },
+          {
+            "decile": 2,
+            "n": 168,
+            "mean_pred": 0.002109,
+            "mean_true": 0.006245,
+            "mean_signed_err": -0.004136,
+            "mae": 0.007704,
+            "coverage_90": 1.0
+          },
+          {
+            "decile": 3,
+            "n": 168,
+            "mean_pred": 0.013377,
+            "mean_true": 0.017716,
+            "mean_signed_err": -0.004339,
+            "mae": 0.02213,
+            "coverage_90": 0.994048
+          },
+          {
+            "decile": 4,
+            "n": 168,
+            "mean_pred": 0.028245,
+            "mean_true": 0.024629,
+            "mean_signed_err": 0.003616,
+            "mae": 0.033644,
+            "coverage_90": 0.988095
+          },
+          {
+            "decile": 5,
+            "n": 168,
+            "mean_pred": 0.044687,
+            "mean_true": 0.046691,
+            "mean_signed_err": -0.002004,
+            "mae": 0.051867,
+            "coverage_90": 0.970238
+          },
+          {
+            "decile": 6,
+            "n": 168,
+            "mean_pred": 0.067696,
+            "mean_true": 0.052806,
+            "mean_signed_err": 0.01489,
+            "mae": 0.052279,
+            "coverage_90": 0.988095
+          },
+          {
+            "decile": 7,
+            "n": 168,
+            "mean_pred": 0.099421,
+            "mean_true": 0.097952,
+            "mean_signed_err": 0.001468,
+            "mae": 0.071271,
+            "coverage_90": 0.970238
+          },
+          {
+            "decile": 8,
+            "n": 168,
+            "mean_pred": 0.150088,
+            "mean_true": 0.15037,
+            "mean_signed_err": -0.000282,
+            "mae": 0.097807,
+            "coverage_90": 0.952381
+          },
+          {
+            "decile": 9,
+            "n": 168,
+            "mean_pred": 0.250546,
+            "mean_true": 0.222347,
+            "mean_signed_err": 0.028199,
+            "mae": 0.144206,
+            "coverage_90": 0.755952
+          },
+          {
+            "decile": 10,
+            "n": 168,
+            "mean_pred": 0.793475,
+            "mean_true": 0.830253,
+            "mean_signed_err": -0.036778,
+            "mae": 0.236617,
+            "coverage_90": 0.583333
+          }
+        ]
+      }
+    }
+  }
+}

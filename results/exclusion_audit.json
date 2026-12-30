@@ -1,0 +1,34 @@
+{
+  "counts": {
+    "historical_five_splits_total": 17708,
+    "historical_splits_by_name": {
+      "train": 11483,
+      "calibration": 1730,
+      "test": 1385,
+      "validation": 1754,
+      "evolution_dev": 1356
+    },
+    "final_test_pools_compositions": 1287,
+    "memory_920_compositions": 920,
+    "memory_2584_compositions": 2584,
+    "mp_confirmation_60pool_compositions": 1680,
+    "strong_predictor_training_compositions": 30000,
+    "jarvis_transfer_compositions": 36200
+  },
+  "overlaps": {
+    "confirmation_vs_historical_five": 0,
+    "confirmation_vs_final_test": 0,
+    "confirmation_vs_memory_920": 0,
+    "confirmation_vs_memory_2584": 0,
+    "confirmation_vs_strong_training": 0,
+    "strong_training_vs_historical_five": 0,
+    "strong_training_vs_memory_2584": 0,
+    "memory_920_vs_final_test": 0,
+    "memory_2584_vs_final_test": 0,
+    "jarvis_vs_historical_five": 0,
+    "jarvis_vs_final_test": 0,
+    "jarvis_vs_memory_2584": 0,
+    "jarvis_vs_confirmation": 0
+  },
+  "all_zero_overlap": true
+}

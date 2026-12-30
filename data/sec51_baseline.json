@@ -1,0 +1,568 @@
+{
+  "sources": {
+    "issues": {
+      "raw_mp": 210579,
+      "missing_gap_or_hull": 10091,
+      "bad_formula": 4
+    },
+    "mp": {
+      "n": 200484,
+      "groups": 150200,
+      "available": {
+        "m_p": 7618,
+        "m_n": 7618,
+        "pf_p": 7618,
+        "pf_n": 7618,
+        "s_p": 7618,
+        "s_n": 7618
+      }
+    },
+    "boltz": {
+      "n": 8924,
+      "groups": 7380,
+      "available": {
+        "m_p": 8924,
+        "m_n": 8924,
+        "pf_p": 8924,
+        "pf_n": 8924,
+        "s_p": 8924,
+        "s_n": 8924
+      }
+    },
+    "reference": {
+      "n": 6461,
+      "groups": 5725,
+      "available": {
+        "m_p": 984,
+        "m_n": 984,
+        "pf_p": 984,
+        "pf_n": 984,
+        "s_p": 984,
+        "s_n": 984
+      }
+    },
+    "S2": {
+      "exploratory": {
+        "n": 17199,
+        "groups": 15020,
+        "available": {
+          "m_p": 2210,
+          "m_n": 2210,
+          "pf_p": 2210,
+          "pf_n": 2210,
+          "s_p": 2210,
+          "s_n": 2210
+        }
+      },
+      "id_link": 2210,
+      "excluded_labels_or_link": 0,
+      "effective_labels": {
+        "n": 17199,
+        "groups": 15020,
+        "available": {
+          "m_p": 2210,
+          "m_n": 2210,
+          "pf_p": 2210,
+          "pf_n": 2210,
+          "s_p": 2210,
+          "s_n": 2210
+        }
+      },
+      "reference_intersection": {
+        "n": 1517,
+        "groups": 1376,
+        "available": {
+          "m_p": 318,
+          "m_n": 318,
+          "pf_p": 318,
+          "pf_n": 318,
+          "s_p": 318,
+          "s_n": 318
+        }
+      },
+      "verified_structures_in_measured": {
+        "n": 446,
+        "groups": 429,
+        "available": {
+          "m_p": 318,
+          "m_n": 318,
+          "pf_p": 318,
+          "pf_n": 318,
+          "s_p": 318,
+          "s_n": 318
+        }
+      },
+      "valid_structures": {
+        "n": 16668,
+        "groups": 14525,
+        "available": {
+          "m_p": 2185,
+          "m_n": 2185,
+          "pf_p": 2185,
+          "pf_n": 2185,
+          "s_p": 2185,
+          "s_n": 2185
+        }
+      },
+      "excluded_structures": {
+        "FileNotFoundError": 531
+      }
+    },
+    "S3": {
+      "exploratory": {
+        "n": 7455,
+        "groups": 6881,
+        "available": {
+          "m_p": 493,
+          "m_n": 493,
+          "pf_p": 493,
+          "pf_n": 493,
+          "s_p": 493,
+          "s_n": 493
+        }
+      },
+      "id_link": 493,
+      "excluded_labels_or_link": 6962,
+      "effective_labels": {
+        "n": 493,
+        "groups": 473,
+        "available": {
+          "m_p": 493,
+          "m_n": 493,
+          "pf_p": 493,
+          "pf_n": 493,
+          "s_p": 493,
+          "s_n": 493
+        }
+      },
+      "reference_intersection": {
+        "n": 67,
+        "groups": 66,
+        "available": {
+          "m_p": 67,
+          "m_n": 67,
+          "pf_p": 67,
+          "pf_n": 67,
+          "s_p": 67,
+          "s_n": 67
+        }
+      },
+      "verified_structures_in_measured": {
+        "n": 67,
+        "groups": 66,
+        "available": {
+          "m_p": 67,
+          "m_n": 67,
+          "pf_p": 67,
+          "pf_n": 67,
+          "s_p": 67,
+          "s_n": 67
+        }
+      },
+      "valid_structures": {
+        "n": 493,
+        "groups": 473,
+        "available": {
+          "m_p": 493,
+          "m_n": 493,
+          "pf_p": 493,
+          "pf_n": 493,
+          "s_p": 493,
+          "s_n": 493
+        }
+      },
+      "excluded_structures": {}
+    },
+    "S6": {
+      "exploratory": {
+        "n": 16539,
+        "groups": 13313,
+        "available": {
+          "m_p": 2635,
+          "m_n": 2635,
+          "pf_p": 2635,
+          "pf_n": 2635,
+          "s_p": 2635,
+          "s_n": 2635
+        }
+      },
+      "id_link": 2635,
+      "excluded_labels_or_link": 13904,
+      "effective_labels": {
+        "n": 2635,
+        "groups": 2291,
+        "available": {
+          "m_p": 2635,
+          "m_n": 2635,
+          "pf_p": 2635,
+          "pf_n": 2635,
+          "s_p": 2635,
+          "s_n": 2635
+        }
+      },
+      "reference_intersection": {
+        "n": 366,
+        "groups": 331,
+        "available": {
+          "m_p": 366,
+          "m_n": 366,
+          "pf_p": 366,
+          "pf_n": 366,
+          "s_p": 366,
+          "s_n": 366
+        }
+      },
+      "verified_structures_in_measured": {
+        "n": 366,
+        "groups": 331,
+        "available": {
+          "m_p": 366,
+          "m_n": 366,
+          "pf_p": 366,
+          "pf_n": 366,
+          "s_p": 366,
+          "s_n": 366
+        }
+      },
+      "valid_structures": {
+        "n": 2527,
+        "groups": 2187,
+        "available": {
+          "m_p": 2527,
+          "m_n": 2527,
+          "pf_p": 2527,
+          "pf_n": 2527,
+          "s_p": 2527,
+          "s_n": 2527
+        }
+      },
+      "excluded_structures": {
+        "FileNotFoundError": 108
+      }
+    }
+  },
+  "definitions": {
+    "population": "Nonmagnetic MP, hull <=0.05 eV/atom. S2 gap [0.5,2.5], S3 (0,1], S6 oxygen and gap >=2 eV. S3 requires both carriers complete. S6 requires positive m_p. MP CIF and applicable native structures must pass extraction and match composition. Counts can overlap across these diagnostic slices only.",
+    "models": "ModelStore on each target's explicit test records. Native structure for mass, MP CIF for gap and hull. metrics_delta = measured minus archived. No clipping beyond ModelStore.",
+    "link": "MP ID and reduced composition match, no claim of identical structures. linked_triple uses mass test IDs with verified MP CIF in extracted sample. both_model_tests intersects explicit target lists. Null means denominator zero.",
+    "thresholds": "Inclusive pass. FNR among actual positives, FPR among negatives. Crossing means interval permits both decisions. Near if absolute truth distance <= half_width. Gap eV, hull eV/atom, masses electron masses.",
+    "sensitivity": "Random(42) sample of 200 sorted test MP IDs. Per-ID RNG from SHA256. ASE permutation, wrapped uniform fractional translation and 2x1x1 repeat. Rank change is fraction with different gap midrank over 200. Joint flip uses gap >=3 and hull <=0.05."
+  },
+  "models": {
+    "band_gap": {
+      "n": 945,
+      "mae": 0.6118654090715708,
+      "rmse": 0.9513991903745468,
+      "r2": 0.5167863916261666,
+      "interval_coverage": 0.8984126984126984,
+      "median_interval_width": 2.2496957306972587,
+      "metrics_delta": {
+        "n": 0,
+        "mae": 0.0,
+        "rmse": 0.0,
+        "r2": 0.0,
+        "interval_coverage": 0.0,
+        "median_interval_width": 0.0
+      },
+      "cuts": {
+        "3": {
+          "n": 945,
+          "positive": 90,
+          "fnr": 0.6666666666666666,
+          "fpr": 0.021052631578947368,
+          "recall": 0.3333333333333333,
+          "crossing": 0.2529100529100529,
+          "half_width": 0.2,
+          "near_n": 25,
+          "near_error": 0.4,
+          "far_n": 920,
+          "far_error": 0.07391304347826087
+        },
+        "2.5": {
+          "n": 945,
+          "positive": 131,
+          "fnr": 0.5419847328244275,
+          "fpr": 0.03931203931203931,
+          "recall": 0.4580152671755725,
+          "crossing": 0.3978835978835979,
+          "half_width": 0.2,
+          "near_n": 30,
+          "near_error": 0.5,
+          "far_n": 915,
+          "far_error": 0.09617486338797815
+        },
+        "3.5": {
+          "n": 945,
+          "positive": 65,
+          "fnr": 0.8,
+          "fpr": 0.0011363636363636363,
+          "recall": 0.2,
+          "crossing": 0.16296296296296298,
+          "half_width": 0.2,
+          "near_n": 19,
+          "near_error": 0.42105263157894735,
+          "far_n": 926,
+          "far_error": 0.04859611231101512
+        }
+      }
+    },
+    "energy_above_hull": {
+      "n": 945,
+      "mae": 0.10291934133692449,
+      "rmse": 0.28713091352710646,
+      "r2": 0.5503961787648042,
+      "interval_coverage": 0.9354497354497354,
+      "median_interval_width": 0.293136107722471,
+      "metrics_delta": {
+        "n": 0,
+        "mae": -5.880962045012872e-06,
+        "rmse": -8.67506558921427e-07,
+        "r2": 2.7167736714739377e-06,
+        "interval_coverage": 0.0,
+        "median_interval_width": 0.0
+      },
+      "cuts": {
+        "0.05": {
+          "n": 945,
+          "positive": 579,
+          "fnr": 0.46459412780656306,
+          "fpr": 0.11475409836065574,
+          "recall": 0.5354058721934369,
+          "crossing": 0.9470899470899471,
+          "half_width": 0.01,
+          "near_n": 49,
+          "near_error": 0.30612244897959184,
+          "far_n": 896,
+          "far_error": 0.33035714285714285
+        }
+      }
+    },
+    "hole_mass": {
+      "n": 650,
+      "mae": 23377.10982007542,
+      "rmse": 505020.2486822453,
+      "r2": -0.002097615481094106,
+      "interval_coverage": 0.8969230769230769,
+      "median_interval_width": 129.9959354531862,
+      "log10_mae": 0.4687620391656826,
+      "metrics_delta": {
+        "n": 0,
+        "mae": 0.0,
+        "rmse": 0.0,
+        "r2": 2.220446049250313e-16,
+        "log10_mae": 0.0,
+        "interval_coverage": 0.0,
+        "median_interval_width": 0.0
+      },
+      "cuts": {
+        "2": {
+          "n": 650,
+          "positive": 91,
+          "fnr": 0.6483516483516484,
+          "fpr": 0.01967799642218247,
+          "recall": 0.3516483516483517,
+          "crossing": 0.5553846153846154,
+          "half_width": 0.25,
+          "near_n": 23,
+          "near_error": 0.5652173913043478,
+          "far_n": 627,
+          "far_error": 0.09090909090909091
+        },
+        "3": {
+          "n": 650,
+          "positive": 142,
+          "fnr": 0.5774647887323944,
+          "fpr": 0.027559055118110236,
+          "recall": 0.4225352112676056,
+          "crossing": 0.6723076923076923,
+          "half_width": 0.25,
+          "near_n": 36,
+          "near_error": 0.4444444444444444,
+          "far_n": 614,
+          "far_error": 0.13029315960912052
+        }
+      }
+    }
+  },
+  "joint": {
+    "mp_pair_2.5_None": {
+      "n": 945,
+      "positive": 100,
+      "fnr": 0.82,
+      "fpr": 0.01775147928994083,
+      "recall": 0.18
+    },
+    "mp_pair_3_None": {
+      "n": 945,
+      "positive": 78,
+      "fnr": 0.8846153846153846,
+      "fpr": 0.00922722029988466,
+      "recall": 0.11538461538461539
+    },
+    "mp_pair_3.5_None": {
+      "n": 945,
+      "positive": 56,
+      "fnr": 0.9642857142857143,
+      "fpr": 0.0011248593925759281,
+      "recall": 0.03571428571428571
+    },
+    "linked_triple_2.5_2": {
+      "n": 511,
+      "positive": 11,
+      "fnr": 1.0,
+      "fpr": 0.0,
+      "recall": 0.0
+    },
+    "linked_triple_2.5_3": {
+      "n": 511,
+      "positive": 25,
+      "fnr": 1.0,
+      "fpr": 0.0,
+      "recall": 0.0
+    },
+    "linked_triple_3_2": {
+      "n": 511,
+      "positive": 5,
+      "fnr": 1.0,
+      "fpr": 0.0,
+      "recall": 0.0
+    },
+    "linked_triple_3_3": {
+      "n": 511,
+      "positive": 15,
+      "fnr": 1.0,
+      "fpr": 0.0,
+      "recall": 0.0
+    },
+    "linked_triple_3.5_2": {
+      "n": 511,
+      "positive": 2,
+      "fnr": 1.0,
+      "fpr": 0.0,
+      "recall": 0.0
+    },
+    "linked_triple_3.5_3": {
+      "n": 511,
+      "positive": 8,
+      "fnr": 1.0,
+      "fpr": 0.0,
+      "recall": 0.0
+    },
+    "oxygen_triple_2.5_2": {
+      "n": 302,
+      "positive": 7,
+      "fnr": 1.0,
+      "fpr": 0.0,
+      "recall": 0.0
+    },
+    "oxygen_triple_2.5_3": {
+      "n": 302,
+      "positive": 18,
+      "fnr": 1.0,
+      "fpr": 0.0,
+      "recall": 0.0
+    },
+    "oxygen_triple_3_2": {
+      "n": 302,
+      "positive": 4,
+      "fnr": 1.0,
+      "fpr": 0.0,
+      "recall": 0.0
+    },
+    "oxygen_triple_3_3": {
+      "n": 302,
+      "positive": 12,
+      "fnr": 1.0,
+      "fpr": 0.0,
+      "recall": 0.0
+    },
+    "oxygen_triple_3.5_2": {
+      "n": 302,
+      "positive": 2,
+      "fnr": 1.0,
+      "fpr": 0.0,
+      "recall": 0.0
+    },
+    "oxygen_triple_3.5_3": {
+      "n": 302,
+      "positive": 7,
+      "fnr": 1.0,
+      "fpr": 0.0,
+      "recall": 0.0
+    },
+    "both_model_tests_2.5_2": {
+      "n": 32,
+      "positive": 1,
+      "fnr": 1.0,
+      "fpr": 0.0,
+      "recall": 0.0
+    },
+    "both_model_tests_2.5_3": {
+      "n": 32,
+      "positive": 3,
+      "fnr": 1.0,
+      "fpr": 0.0,
+      "recall": 0.0
+    },
+    "both_model_tests_3_2": {
+      "n": 32,
+      "positive": 0,
+      "fnr": null,
+      "fpr": 0.0,
+      "recall": null
+    },
+    "both_model_tests_3_3": {
+      "n": 32,
+      "positive": 0,
+      "fnr": null,
+      "fpr": 0.0,
+      "recall": null
+    },
+    "both_model_tests_3.5_2": {
+      "n": 32,
+      "positive": 0,
+      "fnr": null,
+      "fpr": 0.0,
+      "recall": null
+    },
+    "both_model_tests_3.5_3": {
+      "n": 32,
+      "positive": 0,
+      "fnr": null,
+      "fpr": 0.0,
+      "recall": null
+    }
+  },
+  "sensitivity": {
+    "permutation": {
+      "n": 200,
+      "original_mae": 0.5399047593020465,
+      "mae": 0.5399047593020465,
+      "delta_mae": 0.0,
+      "mean_abs_change": 0.0,
+      "gap_flip": 0.0,
+      "joint_flip": 0.0,
+      "rank_change": 0.0
+    },
+    "translation": {
+      "n": 200,
+      "original_mae": 0.5399047593020465,
+      "mae": 0.5399047593020465,
+      "delta_mae": 0.0,
+      "mean_abs_change": 0.0,
+      "gap_flip": 0.0,
+      "joint_flip": 0.0,
+      "rank_change": 0.0
+    },
+    "supercell": {
+      "n": 200,
+      "original_mae": 0.5399047593020465,
+      "mae": 0.5531717829288225,
+      "delta_mae": 0.013267023626776009,
+      "mean_abs_change": 0.033789313361495765,
+      "gap_flip": 0.005,
+      "joint_flip": 0.0,
+      "rank_change": 0.88
+    }
+  }
+}

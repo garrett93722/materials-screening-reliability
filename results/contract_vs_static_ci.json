@@ -1,0 +1,334 @@
+{
+  "all": {
+    "f1": {
+      "contract_only": 0.242735,
+      "static": 0.224573,
+      "difference": 0.018162,
+      "ci_lo": 0.0,
+      "ci_hi": 0.04383,
+      "n_pools": 52,
+      "excludes_zero": false
+    },
+    "precision": {
+      "contract_only": 0.249038,
+      "static": 0.23109,
+      "difference": 0.017949,
+      "ci_lo": 0.0,
+      "ci_hi": 0.043606,
+      "n_pools": 52,
+      "excludes_zero": false
+    },
+    "recall": {
+      "contract_only": 0.255395,
+      "static": 0.236966,
+      "difference": 0.018429,
+      "ci_lo": 0.0,
+      "ci_hi": 0.044872,
+      "n_pools": 52,
+      "excludes_zero": false
+    },
+    "ndcg": {
+      "contract_only": 0.257383,
+      "static": 0.241002,
+      "difference": 0.016381,
+      "ci_lo": -0.000483,
+      "ci_hi": 0.042022,
+      "n_pools": 52,
+      "excludes_zero": false
+    },
+    "hard_rate": {
+      "contract_only": 0.251282,
+      "static": 0.233974,
+      "difference": 0.017308,
+      "ci_lo": -0.009615,
+      "ci_hi": 0.046154,
+      "n_pools": 52,
+      "excludes_zero": false
+    },
+    "slot_hit": {
+      "contract_only": 0.16453,
+      "static": 0.150427,
+      "difference": 0.014103,
+      "ci_lo": 0.0,
+      "ci_hi": 0.033333,
+      "n_pools": 52,
+      "excludes_zero": false
+    },
+    "rejection": {
+      "contract_only": 0.925,
+      "static": 0.875,
+      "difference": 0.05,
+      "ci_lo": 0.0,
+      "ci_hi": 0.125,
+      "n_pools": 20,
+      "excludes_zero": false
+    },
+    "failed": {
+      "contract_only": 0,
+      "static": 0.012821,
+      "difference": -0.012821,
+      "ci_lo": -0.032051,
+      "ci_hi": 0.0,
+      "n_pools": 52,
+      "excludes_zero": false
+    },
+    "evidence": {
+      "contract_only": 1,
+      "static": 0.987179,
+      "difference": 0.012821,
+      "ci_lo": 0.0,
+      "ci_hi": 0.032051,
+      "n_pools": 52,
+      "excludes_zero": false
+    }
+  },
+  "S6": {
+    "f1": {
+      "contract_only": 0.138889,
+      "static": 0.138889,
+      "difference": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0,
+      "n_pools": 9,
+      "excludes_zero": false
+    },
+    "precision": {
+      "contract_only": 0.166667,
+      "static": 0.166667,
+      "difference": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0,
+      "n_pools": 9,
+      "excludes_zero": false
+    },
+    "recall": {
+      "contract_only": 0.12963,
+      "static": 0.12963,
+      "difference": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0,
+      "n_pools": 9,
+      "excludes_zero": false
+    },
+    "ndcg": {
+      "contract_only": 0.146111,
+      "static": 0.146111,
+      "difference": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0,
+      "n_pools": 9,
+      "excludes_zero": false
+    },
+    "hard_rate": {
+      "contract_only": 0.074074,
+      "static": 0.074074,
+      "difference": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0,
+      "n_pools": 9,
+      "excludes_zero": false
+    },
+    "slot_hit": {
+      "contract_only": 0.049383,
+      "static": 0.049383,
+      "difference": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0,
+      "n_pools": 9,
+      "excludes_zero": false
+    },
+    "rejection": {
+      "contract_only": 1,
+      "static": 0.8,
+      "difference": 0.2,
+      "ci_lo": 0.0,
+      "ci_hi": 0.4,
+      "n_pools": 5,
+      "excludes_zero": false
+    },
+    "failed": {
+      "contract_only": 0,
+      "static": 0.074074,
+      "difference": -0.074074,
+      "ci_lo": -0.185185,
+      "ci_hi": 0.0,
+      "n_pools": 9,
+      "excludes_zero": false
+    },
+    "evidence": {
+      "contract_only": 1,
+      "static": 0.925926,
+      "difference": 0.074074,
+      "ci_lo": 0.0,
+      "ci_hi": 0.185185,
+      "n_pools": 9,
+      "excludes_zero": false
+    }
+  },
+  "S2": {
+    "f1": {
+      "contract_only": 0.237854,
+      "static": 0.210076,
+      "difference": 0.027778,
+      "ci_lo": 0.0,
+      "ci_hi": 0.063725,
+      "n_pools": 34,
+      "excludes_zero": false
+    },
+    "precision": {
+      "contract_only": 0.241013,
+      "static": 0.213562,
+      "difference": 0.027451,
+      "ci_lo": 0.0,
+      "ci_hi": 0.063725,
+      "n_pools": 34,
+      "excludes_zero": false
+    },
+    "recall": {
+      "contract_only": 0.258578,
+      "static": 0.230392,
+      "difference": 0.028186,
+      "ci_lo": 0.0,
+      "ci_hi": 0.064951,
+      "n_pools": 34,
+      "excludes_zero": false
+    },
+    "ndcg": {
+      "contract_only": 0.253401,
+      "static": 0.227609,
+      "difference": 0.025791,
+      "ci_lo": 0.0,
+      "ci_hi": 0.061386,
+      "n_pools": 34,
+      "excludes_zero": false
+    },
+    "hard_rate": {
+      "contract_only": 0.26732,
+      "static": 0.231046,
+      "difference": 0.036275,
+      "ci_lo": 0.001961,
+      "ci_hi": 0.07549,
+      "n_pools": 34,
+      "excludes_zero": true
+    },
+    "slot_hit": {
+      "contract_only": 0.152288,
+      "static": 0.130719,
+      "difference": 0.021569,
+      "ci_lo": 0.0,
+      "ci_hi": 0.05098,
+      "n_pools": 34,
+      "excludes_zero": false
+    },
+    "rejection": {
+      "contract_only": 0.961538,
+      "static": 0.961538,
+      "difference": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0,
+      "n_pools": 13,
+      "excludes_zero": false
+    },
+    "failed": {
+      "contract_only": 0,
+      "static": 0,
+      "difference": 0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0,
+      "n_pools": 34,
+      "excludes_zero": false
+    },
+    "evidence": {
+      "contract_only": 1,
+      "static": 1,
+      "difference": 0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0,
+      "n_pools": 34,
+      "excludes_zero": false
+    }
+  },
+  "S3": {
+    "f1": {
+      "contract_only": 0.365021,
+      "static": 0.365021,
+      "difference": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0,
+      "n_pools": 9,
+      "excludes_zero": false
+    },
+    "precision": {
+      "contract_only": 0.361728,
+      "static": 0.361728,
+      "difference": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0,
+      "n_pools": 9,
+      "excludes_zero": false
+    },
+    "recall": {
+      "contract_only": 0.369136,
+      "static": 0.369136,
+      "difference": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0,
+      "n_pools": 9,
+      "excludes_zero": false
+    },
+    "ndcg": {
+      "contract_only": 0.383697,
+      "static": 0.386487,
+      "difference": -0.00279,
+      "ci_lo": -0.008369,
+      "ci_hi": 0.0,
+      "n_pools": 9,
+      "excludes_zero": false
+    },
+    "hard_rate": {
+      "contract_only": 0.367901,
+      "static": 0.404938,
+      "difference": -0.037037,
+      "ci_lo": -0.111111,
+      "ci_hi": 0.0,
+      "n_pools": 9,
+      "excludes_zero": false
+    },
+    "slot_hit": {
+      "contract_only": 0.325926,
+      "static": 0.325926,
+      "difference": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0,
+      "n_pools": 9,
+      "excludes_zero": false
+    },
+    "rejection": {
+      "contract_only": 0.5,
+      "static": 0.5,
+      "difference": 0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0,
+      "n_pools": 2,
+      "excludes_zero": false
+    },
+    "failed": {
+      "contract_only": 0,
+      "static": 0,
+      "difference": 0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0,
+      "n_pools": 9,
+      "excludes_zero": false
+    },
+    "evidence": {
+      "contract_only": 1,
+      "static": 1,
+      "difference": 0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0,
+      "n_pools": 9,
+      "excludes_zero": false
+    }
+  }
+}

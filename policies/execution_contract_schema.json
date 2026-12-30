@@ -1,0 +1,61 @@
+{
+  "schema_name": "typed_execution_contract_v1",
+  "description": "Six semantic workflow-consistency checks enforced under controlled replay without altering frozen property predictions.",
+  "canonical_property_routes": {
+    "S2": "CGHRV",
+    "S3": "CGHTRV",
+    "S6_original": "CGHMRV",
+    "S6_confirmation_and_jarvis": "CGHRV"
+  },
+  "route_operation_codes": {
+    "C": "Composition validation & reduced-stoichiometry key verification (64-char SHA-256 + 138-dim feature check)",
+    "G": "Frozen band-gap property lookup/prediction",
+    "H": "Frozen energy-above-hull property lookup/prediction",
+    "M": "Frozen hole effective mass prediction (original S6 only)",
+    "T": "Permitted BoltzTraP 300 K / 10^18 cm^-3 transport lookup (S3 only)",
+    "R": "Reference-consistent candidate ranking (lexicographic, weighted midrank, or Pareto)",
+    "V": "Deterministic verification of hard-constraint survival and Top-K agreement"
+  },
+  "semantic_checks": [
+    {
+      "id": 1,
+      "key": "bind_task",
+      "name": "Task binding",
+      "description": "Bind parsed k, ranking mode, and numeric constraints strictly to the public task specification."
+    },
+    {
+      "id": 2,
+      "key": "canonical_route",
+      "name": "Canonical property route",
+      "description": "Enforce the declared scenario property route (CGHRV / CGHTRV / CGHMRV)."
+    },
+    {
+      "id": 3,
+      "key": "verify_records",
+      "name": "Record validity and identity",
+      "description": "Verify candidate IDs, structure hashes, feature dimensions, and reduced-composition keys."
+    },
+    {
+      "id": 4,
+      "key": "align_rows",
+      "name": "Row and evidence alignment",
+      "description": "Require cited evidence records to match returned material IDs, ordering, and logged property values."
+    },
+    {
+      "id": 5,
+      "key": "rank_cite_agree",
+      "name": "Ranking and citation agreement",
+      "description": "Require returned Top-K IDs to equal the verified ranking output (`review['top']`)."
+    },
+    {
+      "id": 6,
+      "key": "empty_guard",
+      "name": "Empty-response completion",
+      "description": "Return a completed, validated `EMPTY` response when no candidates pass; execution failures do not count as rejections."
+    }
+  ],
+  "scope_boundaries": [
+    "Checks execution-path consistency only; does not independently certify the physical accuracy of computational database labels.",
+    "Evaluated via controlled replay holding the public task, recorded model proposal, and cached property values fixed."
+  ]
+}

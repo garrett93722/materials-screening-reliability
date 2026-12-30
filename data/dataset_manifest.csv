@@ -1,0 +1,5 @@
+dataset,release_or_snapshot,archive_mtime_utc,raw_records,filtered_records,reduced_compositions,file_bytes,sha256
+Materials Project (MP) archived snapshot,Local archived snapshot (data/all_materials_data.csv),2025-12-16T08:11:01Z,210579,200484,150200,9659156,5b7cf5409c06f42c77cbd3038995a75a1c6eacb218aa495ed6d1eea54c1e2661
+BoltzTraP electronic transport archive,"Ricci et al. (2017) boltztrap_mp.json.gz (300 K, 10^18 cm^-3)",2026-12-14T08:44:18Z,8924,8924,7380,14020267,02c8ea59a3805cdd50aef6f6f55c3d0148eda9e5cab871ff37d2fa46fb5941d7
+JARVIS-DFT 3D snapshot,JARVIS-DFT 3D 2022-12-12 snapshot (Figshare 38521619 / jarvis3d.zip),2026-12-14T14:19:23Z,75993,36200,36200,40811489,d4c64660e9e1fa45c82bd8868a96ec10162195eed69636445972c05550d8d0d6
+JARVIS-DFT transfer cohort (processed),"experiment_dec/remaining/external.jsonl (3,247 pools)",2026-12-15T03:10:37Z,36200,36200,36200,5286782,ba7369c769eedd73254f3091dd06cf878d3e8e5860c6a317d7bb1d2f924ecaf8

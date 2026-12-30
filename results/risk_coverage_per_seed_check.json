@@ -1,0 +1,53 @@
+{
+  "complete_v1": {
+    "per_seed_accepted_only_f1": [
+      0.264352,
+      0.248995,
+      0.271975,
+      0.263519,
+      0.267716
+    ],
+    "mean_across_seeds": 0.263311,
+    "per_seed_accepted_pools": [
+      60,
+      60,
+      60,
+      60,
+      59
+    ]
+  },
+  "quantile_gated_v2": {
+    "per_seed_accepted_only_f1": [
+      0.211002,
+      0.206645,
+      0.202579,
+      0.214379,
+      0.221729
+    ],
+    "mean_across_seeds": 0.211267,
+    "per_seed_accepted_pools": [
+      51,
+      51,
+      52,
+      51,
+      51
+    ]
+  },
+  "strong_risk": {
+    "per_seed_accepted_only_f1": [
+      0.320591,
+      0.320591,
+      0.320591,
+      0.320591,
+      0.320591
+    ],
+    "mean_across_seeds": 0.320591,
+    "per_seed_accepted_pools": [
+      36,
+      36,
+      36,
+      36,
+      36
+    ]
+  }
+}

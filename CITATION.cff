@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this repository or benchmark protocol, please cite the accompanying manuscript."
+type: software
+title: "Reliability Assessment of Computational Materials Screening Workflows: Execution Verification, Local-Estimator Benchmarks, and Abstention Trade-offs"
+repository-code: "https://github.com/garrett93722/materials-screening-reliability"
+license: MIT
+authors:
+  - family-names: Shang
+    given-names: Yijia
+    affiliation: "School of Software and Microelectronics, Peking University, Beijing 102600, China"
+  - family-names: Lu
+    given-names: Jiaqi
+    affiliation: "School of Software and Microelectronics, Peking University, Beijing 102600, China"
+  - family-names: Yang
+    given-names: Daqian
+    affiliation: "School of Software and Microelectronics, Peking University, Beijing 102600, China"
+  - family-names: Wang
+    given-names: Zhenyu
+    email: "zw@ss.pku.edu.cn"
+    affiliation: "School of Software and Microelectronics, Peking University, Beijing 102600, China"
+  - family-names: Jing
+    given-names: Xiang
+    affiliation: "School of Software and Microelectronics, Peking University, Beijing 102600, China"
+  - family-names: Li
+    given-names: Zhiqiang
+    email: "lizq@cetc13.cn"
+    affiliation: "13th Research Institute of CETC, Shijiazhuang 050051, P.R. China"
+  - family-names: Zhang
+    given-names: Lixiang
+    affiliation: "13th Research Institute of CETC, Shijiazhuang 050051, P.R. China"
+keywords:
+  - computational materials screening
+  - materials informatics
+  - workflow verification
+  - risk-coverage
+  - selective prediction
+  - materials databases
